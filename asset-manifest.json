@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/KindFund/static/css/main.3acd4e7b.css",
+    "main.js": "/KindFund/static/js/main.4e46f7f3.js",
+    "static/js/453.f33c9c0b.chunk.js": "/KindFund/static/js/453.f33c9c0b.chunk.js",
+    "index.html": "/KindFund/index.html",
+    "main.3acd4e7b.css.map": "/KindFund/static/css/main.3acd4e7b.css.map",
+    "main.4e46f7f3.js.map": "/KindFund/static/js/main.4e46f7f3.js.map",
+    "453.f33c9c0b.chunk.js.map": "/KindFund/static/js/453.f33c9c0b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3acd4e7b.css",
+    "static/js/main.4e46f7f3.js"
+  ]
+}
